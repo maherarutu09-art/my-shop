@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Account | Unique Fashion Point</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">UNIQUE <span>FASHION POINT</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html">Cart <b id="cart-count">0</b></a>
+    </nav>
+  </header>
+
+  <main class="section account-page">
+    <div id="account-login-prompt" class="panel" hidden>
+      <h1>My Account</h1>
+      <p>Please <a href="login.html">log in</a> to view your account.</p>
+      <p><a class="btn" href="register.html">Create account</a></p>
+    </div>
+
+    <div id="account-dashboard" hidden>
+      <div class="account-heading">
+        <div>
+          <p class="eyebrow">MY ACCOUNT</p>
+          <h1>Hello, <span id="account-name"></span></h1>
+          <p class="muted">Manage your personal information, address and orders.</p>
+        </div>
+        <button class="text-button" id="logout" type="button">Log out</button>
+      </div>
+
+      <div class="account-layout">
+        <aside class="account-sidebar" aria-label="Account navigation">
+          <button class="account-tab active" type="button" data-account-tab="profile">My profile</button>
+          <button class="account-tab" type="button" data-account-tab="address">My address</button>
+          <button class="account-tab" type="button" data-account-tab="wishlist">My wishlist</button>
+          <button class="account-tab" type="button" data-account-tab="orders">My orders</button>
+        </aside>
+
+        <div class="account-content">
+          <section class="account-panel active" data-account-panel="profile">
+            <h2>Personal information</h2>
+            <form id="profile-form" class="account-form">
+              <div class="account-form-grid">
+                <label>Name<input name="name" autocomplete="name" required></label>
+                <label>Email<input name="email" type="email" autocomplete="email" required></label>
+                <label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
+                <label>Date of birth<input name="birthDate" type="date"></label>
+              </div>
+              <button class="btn" type="submit">Save personal information</button>
+              <p id="profile-message" class="message" aria-live="polite"></p>
+            </form>
+          </section>
+
+          <section class="account-panel" data-account-panel="address" hidden>
+            <h2>My address</h2>
+            <p class="muted">Save your preferred delivery address.</p>
+            <form id="address-form" class="account-form">
+              <label>Street address<textarea name="street" autocomplete="street-address" rows="3"></textarea></label>
+              <div class="account-form-grid">
+                <label>City<input name="city" autocomplete="address-level2"></label>
+                <label>State<input name="state" autocomplete="address-level1"></label>
+                <label>PIN code<input name="pincode" inputmode="numeric" pattern="[0-9]{6}" autocomplete="postal-code"></label>
+              </div>
+              <button class="btn" type="submit">Save address</button>
+              <p id="address-message" class="message" aria-live="polite"></p>
+            </form>
+          </section>
+
+          <section class="account-panel" data-account-panel="wishlist" hidden>
+            <div class="section-heading">
+              <div><h2>My wishlist</h2><p class="muted">Your saved products.</p></div>
+              <a href="wishlist.html">Open wishlist page</a>
+            </div>
+            <div id="account-wishlist" class="product-grid"></div>
+          </section>
+
+          <section class="account-panel" data-account-panel="orders" hidden>
+            <h2>My orders</h2>
+            <p class="muted">Track your order status.</p>
+            <div id="account-orders"></div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer"><small>© 2026 Unique Fashion Point. All rights reserved.</small></footer>
+  <script src="js/common.js"></script>
+  <script src="js/account.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create Account | Unique Fashion Point</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="section narrow auth-page">
+    <a class="brand" href="index.html">UNIQUE <span>FASHION POINT</span></a>
+    <form id="register-form" class="panel auth-panel">
+      <h1>Create Account</h1>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210" pattern="\+?[0-9 ]{8,20}" title="Enter a valid phone number" required></label>
+      <label>Date of birth<input name="birthDate" type="date"></label>
+      <label>Password<input name="password" type="password" autocomplete="new-password" minlength="6" required></label>
+      <button class="btn auth-submit" type="submit">Create account</button>
+      <p id="auth-message" class="message" aria-live="polite"></p>
+      <p class="auth-register">Already have an account? <a href="login.html">Log in</a></p>
+    </form>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/register.js"></script>
+</body>
+</html>

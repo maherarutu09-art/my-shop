@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | Unique Fashion Point</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="section narrow auth-page">
+    <a class="brand" href="index.html">UNIQUE <span>FASHION POINT</span></a>
+    <form id="login-form" class="panel auth-panel">
+      <h1>Login</h1>
+      <label>Email or phone number
+        <input name="identifier" type="text" autocomplete="username" required>
+      </label>
+      <label>Password</label>
+      <div class="password-control">
+        <input name="password" type="password" autocomplete="current-password" required>
+        <button class="password-toggle" id="show-password" type="button" aria-label="Show password" aria-pressed="false">Show</button>
+      </div>
+      <button class="btn auth-submit" type="submit">Log in</button>
+      <p id="auth-message" class="message" aria-live="polite"></p>
+      <p class="auth-actions"><a href="#" id="forgot-password">Forgot password?</a></p>
+      <p class="auth-register">New here? <a href="register.html">Create account</a></p>
+    </form>
+
+    <form id="reset-form" class="panel reset-panel" hidden>
+      <h2>Reset password</h2>
+      <p class="muted">Reset by phone OTP requires an SMS authentication service. This local-only demo cannot send or verify SMS codes.</p>
+      <label>Phone number
+        <input name="phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210" required>
+      </label>
+      <button class="btn" id="send-reset-otp" type="button">Send OTP</button>
+      <label>OTP
+        <input name="otp" inputmode="numeric" autocomplete="one-time-code" disabled>
+      </label>
+      <label>New password
+        <input name="newPassword" type="password" autocomplete="new-password" disabled>
+      </label>
+      <p id="reset-message" class="message" aria-live="polite"></p>
+      <button class="text-button" id="back-to-login" type="button">Back to login</button>
+    </form>
+  </main>
+  <script src="js/common.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

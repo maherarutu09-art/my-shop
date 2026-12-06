@@ -1,0 +1,1 @@
+const root=document.querySelector('#admin-content');if(user()?.role!=='admin')root.innerHTML='<p>Admin login required.</p>';else root.innerHTML='<div class="table-wrap"><table><tr><th>Name</th><th>Email</th></tr>'+read('users').map(u=>`<tr><td>${escapeHtml(u.name)}</td><td>${escapeHtml(u.email)}</td></tr>`).join('')+'</table></div>';

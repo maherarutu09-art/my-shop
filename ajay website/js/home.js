@@ -1,0 +1,1 @@
+const list=document.querySelector('#featured-products');list.innerHTML=products().slice(0,6).map(card).join('')||'<p>No products available.</p>';document.addEventListener('click',e=>{let id=e.target.dataset.add;if(id){let p=products().find(x=>x.id===id);if(p)addToCart(p)}});
